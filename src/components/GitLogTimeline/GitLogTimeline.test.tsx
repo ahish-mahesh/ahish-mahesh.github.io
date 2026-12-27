@@ -77,10 +77,12 @@ describe('GitLogTimeline', () => {
     expect(marker(closed)?.textContent).toBe('[-]');
   });
 
-  it('keeps the now suffix and HEAD decoration on the narrow first commit', () => {
+  it('keeps the HEAD decoration on the narrow first commit, and says now only for a current job', () => {
     mockMatchMedia((q) => q === NARROW_QUERY);
     const { container } = render(<GitLogTimeline />);
-    expect(screen.getAllByText(/· now/)).toHaveLength(1);
+    expect(screen.queryAllByText(/· now/)).toHaveLength(
+      experience.filter((e) => e.end === 'present').length,
+    );
     expect(toggleAt('vffice').textContent).toContain('(HEAD -> main)');
     expect(container.textContent).not.toContain('tag:');
   });

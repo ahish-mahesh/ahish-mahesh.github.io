@@ -24,6 +24,7 @@ export const projects: readonly Project[] = [
     bullets: [
       'Analysed 30+ product cost components: the MSSQL high-availability cluster was ~20% of product cost, ~25% counting its SQL Server Enterprise licences.',
       'Led a team of three, me included, through a low-code migration to a multi-node PostgreSQL cluster on Babelfish. We wrote a middle layer that translated 1,200+ MSSQL queries into Babelfish-supported form.',
+      'I built the Linux high-availability cluster under it from scratch, with Heartbeat.',
       'Per-unit product cost down 25%, with the SQL Server Enterprise licences and HA hardware gone. The cheaper edition let 3 smaller customers sign, ~$2M in annual contract value.',
     ],
   },

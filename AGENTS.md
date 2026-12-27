@@ -37,7 +37,7 @@ Goal: spend Opus where judgment matters, use cheaper models where the work is we
 
 ## 1. The goal
 
-A personal portfolio for **Ahish Mahesh**, a software engineer who builds LLM features on a production backend (Gemini and local models on top of C++, C#/.NET, Python and the database tier underneath), hosted on **GitHub Pages** at `https://ahish-mahesh.github.io`.
+A personal portfolio for **Ahish Mahesh**, a software engineer working in C#/.NET, C++ and React, with the database tier underneath and LLM features in his own projects, hosted on **GitHub Pages** at `https://ahish-mahesh.github.io`.
 
 - **Primary job: recruiter-first showcase.** A hiring manager in Montreal or Toronto should see who Ahish is, what he has shipped, and how to contact him within **one second** of load and **thirty seconds** of scrolling. Everything else is secondary.
 - **Secondary job: a learning project.** Ahish is building this in React to grow front-end skills (React + TypeScript, animation, WebGL via React Three Fiber, performance work, testing, CI/CD). Prefer approaches that teach something over approaches that hide everything in a dependency, but do not reinvent things that are not worth learning.
@@ -136,8 +136,8 @@ Single page, anchor-linked sections. Order matters (recruiter-first):
 
 - **Left / top (HTML, renders instantly):**
   - Name: `Ahish Mahesh`, revealed with a **decode effect** (react-bits `DecryptedText` or HamishMW's `decoder-text`). Plain text is in the DOM from the start so screen readers and crawlers see it.
-  - One-liner: *Software engineer. LLM features on a production backend, plus the database tier underneath.*
-  - Sub-line: *Back end developer at Vffice · CS master's at Concordia, Dec 2026 · Montreal*
+  - One-liner: *Software engineer. C#/.NET, C++ and React in production, plus the database tier underneath.*
+  - Sub-line: *Most recently back end developer at Vffice · CS master's at Concordia, Dec 2026 · Montreal*
   - Buttons: `[ view projects ]` `[ resume.pdf ]` `[ email ]`
 - **Right / behind (lazy, decorative, `aria-hidden`):** **an ASCII-rendered 3D database cylinder stack.**
   - Three stacked `CylinderGeometry` "platters" with small gaps (the classic database icon), built from primitives, no model file needed.
@@ -161,11 +161,12 @@ PID  NAME              STACK                         METRIC
 104  project5k-bot     Python llama-cpp Gemini        [||||||||||||      ] local llm + gemini
 ```
 
-Featured (expanded case studies, in this order). Every project fact below was checked against the repo code on 2026-10-10 and matches the Softchoice resume (`ai-job-search/cv/main_softchoice_software_engineer_ai.tex`, fact-check commit `683f416`). See the "never claim" list in §6.
+Featured (expanded case studies, in this order). Every project fact below was checked against the repo code on 2026-10-10 (fact-check commit `683f416` in `ai-job-search`). Content was last synced with the `ai-job-search` candidate profile and December CVs on 2026-12-27. See the "never claim" list in §6.
 
 1. **KLA: MSSQL to multi-node PostgreSQL migration** (no public repo; this is the strongest story)
    - Analysed 30+ product cost components; the MSSQL high-availability cluster was ~20% of product cost (~25% counting its SQL Server Enterprise licences).
    - Led a three-person team (Ahish included) through a low-code migration to a multi-node PostgreSQL cluster on Babelfish, writing a middle layer that translated 1,200+ MSSQL queries into Babelfish-supported form.
+   - Ahish built the Linux high-availability cluster under it from scratch, with Heartbeat.
    - Per-unit product cost down 25% (SQL Server Enterprise licences plus HA hardware removed); the cheaper edition won 3 smaller customers worth ~$2M in annual contract value. The migration enabled these deals; never phrase it as revenue Ahish generated.
    - **Signature animation:** a scroll-driven panel where a query counter runs to 1,200 while a T-SQL snippet passes through the translation layer into Babelfish-supported T-SQL, then a cost bar drops by 25%. Use a *generic illustrative* query, never real KLA code.
 2. **agent-goal** (Goal Genie) ([repo](https://github.com/ahish-mahesh/agent-goal))
@@ -219,16 +220,17 @@ The branch line draws itself as you scroll (Motion `pathLength`); commits fade i
 
 Content:
 
-- **Vffice**, Montreal/Brossard. Back end developer, May 2026 to now (co-op May-Aug 2026, then part time from September).
+- **Vffice**, Montreal/Brossard. Back end developer, May to Dec 2026 (co-op May-Aug 2026, then part time from September to December). The role has ended.
   - Designed a secured REST API connecting a production Microsoft Dynamics 365 Business Central ERP to external systems; extended AL modules for order sync and workflow validation.
-  - Builds with Codex, Codex and Antigravity, and runs Azure DevOps (Repos, Boards, Pipelines) daily through Microsoft's Azure DevOps MCP server.
-  - 23 PRs across 3 repos, owning code review, testing and release; piloted Graphify knowledge-graph documentation, now used across his projects.
+  - Migrated an Electronic Funds Transfer (EFT) extension using test-driven development (no scope or metrics recorded).
+  - Built with Claude Code, Codex and Antigravity, and ran Azure DevOps (Repos, Boards, Pipelines) daily through Microsoft's Azure DevOps MCP server.
+  - 23 PRs across 3 repos, owning code review, testing and release; piloted Graphify knowledge-graph documentation, since adopted across many Vffice projects and his own.
 - **Concordia University**. Teaching assistant, Winter 2026: Data Structures and Algorithms (COMP 352), Programming and Problem Solving (COMP 6481).
-- **KLA Corporation**, Chennai. Software engineer, Jul 2021 to Nov 2024. C++/.NET metrology applications and the SQL Server HA tier (-30% average execution time on the slowest, most-used queries through index and query tuning). Led the PostgreSQL migration (link to case study). Jenkins + MSTest pipeline: quarterly to weekly releases, -40% deployment time, -95% production-escaped defects per release. Mentored four engineers; ran the division's weekly "Tech Junction" talks for ~80 people. On-site escalations and deployments in Korea, Japan and Singapore.
-- **KLA Corporation**. Software engineering intern, 2019-2021 (multiple terms). Migrated a legacy Windows data-management system to a web platform (ReactJS, Three.js, C# REST API, MSSQL): 500+ users, -25% maintenance cost. Placement offer, 8 of 70+ candidates.
+- **KLA Corporation**, Chennai. Software engineer, Jul 2021 to Nov 2024. Multithreaded, high-availability C#/.NET (ASP.NET Core included) and C++ metrology applications; 2+ years of WPF/MVVM desktop utilities, with Entity Framework in several projects; the SQL Server HA tier (-30% average execution time on the slowest, most-used queries through index and query tuning). Led the PostgreSQL migration and built its Linux high-availability cluster by hand (link to case study). Jenkins + MSTest pipeline: quarterly to weekly releases, -40% deployment time, -95% production-escaped defects per release. Mentored 4 new joiners and interns; ran the division's weekly "Tech Junction" talks for ~80 people. On-site escalations and deployments in Korea, Japan and Singapore.
+- **KLA Corporation**. Software engineering intern, 2019-2021 (multiple terms). Migrated a legacy Windows data-management system to a web platform (ReactJS, Three.js, Node.js, C# REST API, MSSQL): 500+ users, -25% maintenance cost. Built a metrology-tool feature with 6+ applications and customer-service engineers, delivered ahead of schedule. Placement offer, 8 of 70+ candidates.
 - **Code Khadi**, Coimbatore. ML intern, May-Jul 2018. Medical assistant chatbot (Dialogflow, Python, NLP).
 
-Education (small block under the timeline): Master of Applied Computer Science (Co-op), Concordia, expected Dec 2026, GPA 4.03/4.30 · Integrated M.Sc. Software Systems, PSG College of Technology, 2016-2021.
+Education (small block under the timeline): Master of Applied Computer Science (Co-op), Concordia, expected Dec 2026, GPA 4.03/4.30 · Integrated M.Sc. Software Systems, PSG College of Technology, 2016-2021, CGPA 8.55/10, First Class.
 
 Awards (one line): 1st place, KLA Hackathon 2024.
 
@@ -243,21 +245,21 @@ Either way, the ASCII source stays in the DOM as a visually hidden `<pre>` or `f
 
 ### 5.5 Skills: "what I reach for" as `neofetch`
 
-Left: small ASCII logo (initials `AM` or a mini cylinder). Right: key/value list, matching the Skills section of the Softchoice resume:
+Left: small ASCII logo (initials `AM` or a mini cylinder). Right: key/value list, matching the skills on the December CVs:
 
 ```
 ahish@montreal
 --------------
-languages   Python · TypeScript/JavaScript · C#/.NET · C++ · SQL · AL
+languages   C#/.NET · C++ · TypeScript/JavaScript · Python · SQL · AL
+backend     REST APIs · ASP.NET Core · Entity Framework · Node.js · Supabase (Auth, Edge Functions) · Google Sign-In · event-driven apps
+interfaces  React · React Native · HTML/CSS · Three.js · WPF (MVVM)
+data        SQL Server (HA) · PostgreSQL · SQLite · Firestore · query tuning · schema migration
+devops      Azure DevOps · Jenkins · CI/CD · MSTest · TDD · Git · Docker · Google Cloud · Linux
+ai tooling  Claude Code · Codex · Antigravity · MCP servers · Graphify · custom agent skills
 llm         Gemini API · context caching · prompt engineering · llama.cpp · llama-cpp-python
 models      Qwen 2.5 · TinyLlama · Phi-2 · Whisper
-backend     REST APIs · Supabase Edge Functions (Deno) · Supabase Auth · Google Sign-In · event-driven apps
-data        PostgreSQL · SQL Server (HA) · SQLite · Firestore · schema migration
-interfaces  React · React Native · Three.js
-devops      Azure DevOps · Google Cloud · Docker · Git · Jenkins · CI/CD · MSTest
-ai tooling  Codex · Codex · Antigravity · MCP servers · Graphify · custom agent skills
 erp         Microsoft Dynamics 365 Business Central (AL)
-spoken      English · Tamil · Malayalam (conversational) · French (A1/A2)
+spoken      English · Tamil · Malayalam (conversational) · French (B1)
 ```
 
 Optional: the classic neofetch color-block row, using theme colors.
@@ -308,8 +310,8 @@ The site should sound like Ahish's GitHub README: understated, specific, dry hum
 - First person, active voice. Collaborative, not solo-hero: credit collaborators where they exist (agent-goal was built with two others; the migration was a team of three, Ahish included).
 - **No invented facts.** Every number on the site comes from §5 of this document. If a new claim is needed, ask Ahish.
 - **Never claim** (checked against the repo code on 2026-10-10 and not supported; fact-check commit `683f416` in `ai-job-search`): RAG, embeddings, vector or semantic search, or Q&A in Agent Notes (planning docs only); direct OpenAI or Anthropic API use; Supabase row-level security; <100ms sync or 1,000+ goals; 92% accuracy, 8 languages, 100+ hours, or audio-to-summary under 2s; Metal acceleration or 3s to 900ms in Project5K; "Azure" on its own (Azure DevOps is fine). Do not bring these back without new evidence from Ahish.
-- If the site mentions AI tooling used to build it (e.g. a "built with" footer line), name **Codex** explicitly.
-- English only for v1. An `fr` toggle is a possible later addition (Montreal market) but Ahish's French is A1/A2, so the site must not imply French working proficiency.
+- If the site mentions AI tooling used to build it (e.g. a "built with" footer line), name **Claude Code** explicitly.
+- English only for v1. An `fr` toggle is a possible later addition (Montreal market) but Ahish's French is B1 (intermediate), so the site must not imply French working proficiency.
 
 ---
 
@@ -391,7 +393,7 @@ Launch on `ahish-mahesh.github.io` first. When a domain is bought:
 
 ### Resume PDF
 
-The site serves the Softchoice resume: source `ai-job-search/cv/main_softchoice_software_engineer_ai.tex` (LaTeX, sb2nov template). **The source has a phone number; the site copy must not** (the site is public and indexed). To build the web copy: copy the `.tex` to a scratch folder, delete the `Mobile: \href{tel:...}{...}` cell from the header (leave the `& \\`), compile twice with `pdflatex`, then check that it is still one page, that `pdftotext` finds no phone number or home address, and that the text below the header matches the original PDF. Copy the result to `public/resume.pdf`. When the resume changes, update §5 to match before changing the site.
+The site serves the general full-stack resume: the exact source `.tex` is recorded in the private `ai-job-search` candidate profile, under Portfolio (LaTeX, sb2nov template). **The source has a phone number and a street address; the site copy must have neither** (the site is public and indexed). To build the web copy: copy the `.tex` to a scratch folder, delete the address after the name and the `\href{tel:...}{...}` cell from the header (leave the `& \\`), compile twice with `lualatex`, then check that it is still one page, that `pdftotext` finds no phone number or home address, and that the text below the header matches the original PDF. Copy the result to `public/resume.pdf`. When the resume changes, update §5 to match before changing the site.
 
 ---
 

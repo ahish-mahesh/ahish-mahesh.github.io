@@ -18,7 +18,7 @@ describe('Hero', () => {
     const dl = container.querySelector('dl');
     expect(dl).not.toBeNull();
     const terms = dl ? within(dl).getAllByRole('term') : [];
-    expect(terms.map((t) => t.textContent)).toEqual(['now', 'before', 'school', 'status']);
+    expect(terms.map((t) => t.textContent)).toEqual(['latest', 'before', 'school', 'status']);
     expect(screen.getByText(profile.status)).toBeInTheDocument();
   });
 

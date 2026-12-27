@@ -6,12 +6,12 @@ const status =
 export const profile: Profile = {
   name: 'Ahish Mahesh',
   oneLiner:
-    'Software engineer. LLM features on a production backend, plus the database tier underneath.',
+    'Software engineer. C#/.NET, C++ and React in production, plus the database tier underneath.',
   background:
-    "Back end developer at Vffice. Software engineer at KLA from 2021 to 2024. CS master's at Concordia, finishing December 2026.",
+    "Most recently back end developer at Vffice. Software engineer at KLA from 2021 to 2024. CS master's at Concordia, finishing December 2026.",
   status,
   facts: [
-    { key: 'now', value: 'back end developer, Vffice' },
+    { key: 'latest', value: 'back end developer, Vffice, May to December 2026' },
     { key: 'before', value: 'software engineer, KLA, 2021 to 2024' },
     { key: 'school', value: "CS master's, Concordia, finishing December 2026" },
     { key: 'status', value: status },

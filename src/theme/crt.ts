@@ -1,11 +1,11 @@
 export const CRT_STORAGE_KEY = 'crt';
 
-/** Off unless the visitor turned it on before. */
+/** On unless the visitor turned it off before. */
 export function readStoredCrt(): boolean {
   try {
-    return localStorage.getItem(CRT_STORAGE_KEY) === 'on';
+    return localStorage.getItem(CRT_STORAGE_KEY) !== 'off';
   } catch {
-    return false;
+    return true;
   }
 }
 

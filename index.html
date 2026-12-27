@@ -15,8 +15,10 @@
         if (!theme) theme = 'paper';
         document.documentElement.dataset.theme = theme;
         try {
-          if (localStorage.getItem('crt') === 'on') document.documentElement.dataset.crt = 'on';
-        } catch (e) {}
+          if (localStorage.getItem('crt') !== 'off') document.documentElement.dataset.crt = 'on';
+        } catch (e) {
+          document.documentElement.dataset.crt = 'on';
+        }
       })();
     </script>
     <title>Ahish Mahesh · software engineer</title>

@@ -9,36 +9,47 @@ export const neofetchLogo = String.raw`  ___  __  __
 |_| |_|_|  |_|`;
 
 export const skills: readonly SkillRow[] = [
-  { key: 'languages', values: ['Python', 'TypeScript/JavaScript', 'C#/.NET', 'C++', 'SQL', 'AL'] },
-  {
-    key: 'llm',
-    values: [
-      'Gemini API',
-      'context caching',
-      'prompt engineering',
-      'llama.cpp',
-      'llama-cpp-python',
-    ],
-  },
-  { key: 'models', values: ['Qwen 2.5', 'TinyLlama', 'Phi-2', 'Whisper'] },
+  { key: 'languages', values: ['C#/.NET', 'C++', 'TypeScript/JavaScript', 'Python', 'SQL', 'AL'] },
   {
     key: 'backend',
     values: [
       'REST APIs',
-      'Supabase Edge Functions (Deno)',
-      'Supabase Auth',
+      'ASP.NET Core',
+      'Entity Framework',
+      'Node.js',
+      'Supabase (Auth, Edge Functions)',
       'Google Sign-In',
       'event-driven apps',
     ],
   },
   {
-    key: 'data',
-    values: ['PostgreSQL', 'SQL Server (HA)', 'SQLite', 'Firestore', 'schema migration'],
+    key: 'interfaces',
+    values: ['React', 'React Native', 'HTML/CSS', 'Three.js', 'WPF (MVVM)'],
   },
-  { key: 'interfaces', values: ['React', 'React Native', 'Three.js'] },
+  {
+    key: 'data',
+    values: [
+      'SQL Server (HA)',
+      'PostgreSQL',
+      'SQLite',
+      'Firestore',
+      'query tuning',
+      'schema migration',
+    ],
+  },
   {
     key: 'devops',
-    values: ['Azure DevOps', 'Google Cloud', 'Docker', 'Git', 'Jenkins', 'CI/CD', 'MSTest'],
+    values: [
+      'Azure DevOps',
+      'Jenkins',
+      'CI/CD',
+      'MSTest',
+      'TDD',
+      'Git',
+      'Docker',
+      'Google Cloud',
+      'Linux',
+    ],
   },
   {
     key: 'ai tooling',
@@ -51,6 +62,17 @@ export const skills: readonly SkillRow[] = [
       'custom agent skills',
     ],
   },
+  {
+    key: 'llm',
+    values: [
+      'Gemini API',
+      'context caching',
+      'prompt engineering',
+      'llama.cpp',
+      'llama-cpp-python',
+    ],
+  },
+  { key: 'models', values: ['Qwen 2.5', 'TinyLlama', 'Phi-2', 'Whisper'] },
   { key: 'erp', values: ['Microsoft Dynamics 365 Business Central (AL)'] },
-  { key: 'spoken', values: ['English', 'Tamil', 'Malayalam (conversational)', 'French (A1/A2)'] },
+  { key: 'spoken', values: ['English', 'Tamil', 'Malayalam (conversational)', 'French (B1)'] },
 ];

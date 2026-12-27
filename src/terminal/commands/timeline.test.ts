@@ -13,7 +13,7 @@ describe('experience', () => {
 
   it('draws the head commit first, in lowercase', () => {
     expect(text[0]).toBe('* 2026-05  vffice (HEAD -> main)  back end developer, montreal/brossard');
-    expect(text[1]).toBe('|          May 2026 to now');
+    expect(text[1]).toBe('|          May to Dec 2026');
     expect(text[2]).toBe('|          started as the co-op, stayed on');
   });
 

@@ -122,7 +122,8 @@ export function GitLogTimeline() {
             const headingId = `exp-${e.id}`;
             const panelId = `exp-panel-${e.id}`;
             const isOpen = open.has(e.id);
-            const now = i === 0 && narrow ? <span className="muted">{' · now'}</span> : null;
+            const now =
+              e.end === 'present' && narrow ? <span className="muted">{' · now'}</span> : null;
             return (
               <li key={e.id} className={styles.item}>
                 {opens ? <Fork dir="open" /> : null}

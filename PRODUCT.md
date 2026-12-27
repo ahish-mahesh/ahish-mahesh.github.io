@@ -12,7 +12,7 @@ Primary: recruiters and hiring managers in Montreal and Toronto. They should lea
 
 ## Product Purpose
 
-A personal portfolio for Ahish Mahesh, a software engineer who builds LLM features on a production backend (Gemini and local models on top of C++, C#/.NET, Python and the database tier). Success is a recruiter contacting him. It is also a learning project for front-end skills (React, TypeScript, animation, R3F, performance, testing, CI/CD), so approaches that teach are preferred over hiding everything in a dependency.
+A personal portfolio for Ahish Mahesh, a software engineer working in C#/.NET, C++ and React, with the database tier underneath and LLM features in his own projects. Success is a recruiter contacting him. It is also a learning project for front-end skills (React, TypeScript, animation, R3F, performance, testing, CI/CD), so approaches that teach are preferred over hiding everything in a dependency.
 
 ## Positioning
 
@@ -30,7 +30,7 @@ Static single-page site on GitHub Pages at https://ahish-mahesh.github.io (user 
 - Three user-switchable themes (paper light is the default, with phosphor dark and amber; a stored choice wins), AA contrast required in all.
 - Quake-style drop-down terminal easter egg driven by the same content data as the page.
 - Targets: Lighthouse mobile Performance >= 90, Accessibility 100, Best Practices >= 95, SEO 100; LCP < 2.5s with hero text as LCP; CLS < 0.05; initial JS <= ~150KB gzip.
-- No phone number, no contact form, English only for v1 (French is A1/A2; do not imply working proficiency).
+- No phone number, no contact form, English only for v1 (French is B1; do not imply working proficiency).
 - Never claim: RAG/embeddings/vector search in Agent Notes, direct OpenAI/Anthropic API use, Supabase RLS, unsupported metrics listed in CLAUDE.md section 6, or bare "Azure".
 - Content facts live in CLAUDE.md section 5 and `src/content/*`; no invented numbers.
 
@@ -40,7 +40,7 @@ Name: Ahish Mahesh. Voice: first person, active, understated, specific, dry humo
 
 ## Evidence on Hand
 
-Real projects and metrics in CLAUDE.md section 5: KLA PostgreSQL/Babelfish migration (no public repo; use only generic illustrative queries), agent-goal, agent-notes-cpp, project5k-bot (public repos under github.com/ahish-mahesh), plus an archive list. Softchoice resume as `public/resume.pdf` (phone number stripped). No testimonials, no photo or avatar (default decision: fully typographic). Do not fabricate customers, press, or benchmarks.
+Real projects and metrics in CLAUDE.md section 5: KLA PostgreSQL/Babelfish migration (no public repo; use only generic illustrative queries), agent-goal, agent-notes-cpp, project5k-bot (public repos under github.com/ahish-mahesh), plus an archive list. General full-stack resume as `public/resume.pdf` (phone number and address stripped). No testimonials, no photo or avatar (default decision: fully typographic). Do not fabricate customers, press, or benchmarks.
 
 ## Product Principles
 

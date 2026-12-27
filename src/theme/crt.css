@@ -1,4 +1,4 @@
-/* Optional CRT layer, off by default (`crt on` in the terminal). Static: no flicker. */
+/* CRT layer, on by default (`crt off` in the terminal). Static: no flicker. */
 :root[data-crt='on'] body {
   text-shadow: 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent);
 }

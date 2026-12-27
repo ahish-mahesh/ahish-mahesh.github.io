@@ -8,8 +8,8 @@ afterEach(() => {
 });
 
 describe('crt', () => {
-  it('is off by default', () => {
-    expect(readStoredCrt()).toBe(false);
+  it('is on by default', () => {
+    expect(readStoredCrt()).toBe(true);
   });
 
   it('round-trips through storage', () => {
@@ -30,7 +30,7 @@ describe('crt', () => {
     expect(() => {
       writeStoredCrt(true);
     }).not.toThrow();
-    expect(readStoredCrt()).toBe(false);
+    expect(readStoredCrt()).toBe(true);
   });
 
   it('sets the attribute when on and removes it when off', () => {

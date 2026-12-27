@@ -108,7 +108,7 @@ Values are starting points. **Every fg/bg pair must pass WCAG AA (4.5:1 body, 3:
 
 - Default: `paper` if `prefers-color-scheme: light`, else `phosphor`. Persist the choice in `localStorage` (wrap in try/catch). Set `data-theme` before React hydrates (inline script in `index.html`) to avoid a flash.
 - Theme switch animates: a quick scanline wipe or character-dissolve across the viewport (≤400ms, disabled under reduced motion).
-- Optional CRT layer (scanlines + faint glow) is **off by default**, toggleable from the terminal (`crt on`).
+- Optional CRT layer (scanlines + faint glow) is **on by default**, toggleable from the terminal (`crt off`).
 
 ### Typography and grid
 
